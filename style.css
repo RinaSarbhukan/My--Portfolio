@@ -2312,7 +2312,39 @@ h6 {
   text-decoration: none;
 }
 
-.cert-footer-badge a:hover {
+.cert-footer-badge .cert-view-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+  padding: 9px 20px;
+  border: 1px solid var(--text-main);
+  border-radius: var(--radius-pill);
+  background-color: var(--text-main);
+  color: #ffffff;
+  font-size: 0.84rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 1.2;
+  text-align: center;
+  white-space: nowrap;
+  transition: all var(--transition-smooth);
+}
+
+.cert-footer-badge .cert-view-button:hover {
+  background-color: var(--accent-blue);
+  border-color: var(--accent-blue);
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px -4px rgba(37, 99, 235, 0.35);
+}
+
+.cert-footer-badge .cert-view-button:focus-visible {
+  outline: 3px solid var(--accent-blue-light);
+  outline-offset: 2px;
+}
+
+.cert-footer-badge a:not(.cert-view-button):hover {
   text-decoration: underline;
 }
 
