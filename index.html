@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rina Sarbhukan - Full-Stack Developer Portfolio. BCA '26 graduate skilled in MERN stack, Python, SQL, client-side compute, and real-time monitoring infrastructure.">
+  <title>Rina Sarbhukan | Portfolio </title>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=blue-r">
+
+  <!-- Google Fonts: Space Grotesk, Plus Jakarta Sans, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+  <link rel="stylesheet" href="style.css?v=python-internship-layout">
+</head>
+<body>
+
+
+<!-- 1. STICKY NAVBAR (All 9 Sections) -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo" aria-label="Rina Sarbhukan Homepage">
+        <span class="brand-name">RINA SARBHUKAN</span>
+        <span class="brand-role">FULL STACK DEVELOPER</span>
+      </a>
+
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#extracurriculars">Extracurriculars</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="Rina_Sarbhukan_Resume%20(3).pdf" class="btn btn-primary btn-sm" target="_blank" rel="noopener" download>
+          <span>Download Resume</span>
+          <span class="btn-arrow">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+          </span>
+        </a>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECTION 1: LANDING PAGE (HERO) -->
+    <section class="hero-section" id="home">
+      <div class="container hero-container">
+        <div class="hero-landing-new">
+          <h1 class="hero-name" aria-label="Rina Sarbhukan">RINA SARBHUKAN</h1>
+          <p class="hero-role">
+            <span id="hero-role-typed" aria-hidden="true">FULL STACK DEVELOPER</span><span class="hero-type-cursor" aria-hidden="true"></span>
+            <span class="hero-role-accessible">Full Stack Developer. MERN Stack Developer. Python Developer. Building reliable web apps.</span>
+          </p>
+          <div class="hero-links">
+            <a href="Rina_Sarbhukan_Resume%20(3).pdf" class="btn btn-primary btn-sm" target="_blank" rel="noopener" download>
+              <svg class="button-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M12 12v6m-3-3 3 3 3-3"/></svg>
+              Resume
+            </a>
+            <a href="https://www.linkedin.com/in/rina-sarbhukan-0563183a3/" class="btn btn-primary btn-sm" target="_blank" rel="noopener">
+              <svg class="button-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.45 20.45h-3.55v-5.56c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM3.56 9h3.56v11.45H3.56V9Z"/></svg>
+              LinkedIn
+            </a>
+            <a href="https://github.com/RinaSarbhukan" class="btn btn-primary btn-sm" target="_blank" rel="noopener">
+              <svg class="button-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              GitHub
+            </a>
+            <a href="https://www.instagram.com/rinasarbhukan" class="btn btn-primary btn-sm" target="_blank" rel="noopener">
+              <svg class="button-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".75" fill="currentColor" stroke="none"/></svg>
+              Instagram
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: ABOUT -->
+    <section class="about-section" id="about">
+      <div class="container">
+
+        <!-- Eyebrow label -->
+        <div class="about-eyebrow">01 / ABOUT ME</div>
+
+        <!-- Big editorial headline -->
+        <div class="about-headline">
+          <h2>From database to deployment <br>I build things that <span class="about-headline-accent">actually work.</span></h2>
+        </div>
+
+        <!-- Two-column body: Image on left, Description card on right -->
+        <div class="about-two-col">
+
+          <!-- LEFT: Compact Image Column with Short Caption -->
+          <div class="about-image-column">
+            <div class="about-image-card">
+              <div class="about-rect-frame">
+                <img src="rina.png" alt="Rina Sarbhukan - Full Stack Developer" class="about-rect-photo">
+              </div>
+              <div class="about-image-caption">
+                <div class="about-caption-name">Miss. Rina Sarbhukan</div>
+                <div class="about-caption-role">Full-Stack Developer · MCA / BCA '26</div>
+                <p class="about-caption-desc">Building resilient systems from intuitive UI to optimized database pipelines.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT: Description Card -->
+          <div class="about-card">
+            <div class="about-card-body">
+              <h3 class="about-subheadline">Engineering reliable web applications with MERN, Python &amp; SQL</h3>
+              <div class="about-bio">
+                <p>
+                  I'm <strong>Rina Sarbhukan</strong>, a BCA 2026 graduate (CGPA 8.02) currently pursuing my <strong>MCA at Tulsiramji Gaikwad-Patil College, Nagpur</strong>. I specialise in designing and developing full-stack web applications that are secure, scalable, performant, and built to last.
+                </p>
+                <p>
+                  My engineering approach focuses on <strong>clean architecture, efficient problem-solving, application security, and data privacy</strong>. I enjoy transforming complex requirements into practical, user-focused solutions with an emphasis on maintainable code and reliable systems.
+                </p>
+                <p>
+                  Projects like <strong>ENCLAVE</strong>, a zero-server browser analytics platform, reflect my focus on solving real-world challenges. I'm also working on <strong>PingPilot</strong>, an uptime-monitoring project currently in development.
+                </p>
+                <p>
+                  I'm passionate about modern web technologies, backend engineering, and continuously improving how software is architected, tested, and deployed. For me, great software isn't just about making things work; it's about making them <strong>reliable, secure, and ready to scale</strong>.
+                </p>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION 3: EXPERIENCE -->
+    <section class="experience-section" id="experience">
+      <div class="container">
+        <!-- Eyebrow label -->
+        <div class="about-eyebrow">02 / WORK &amp; EXPERIENCE</div>
+
+        <!-- Big editorial headline (Consistent with About section) -->
+        <div class="about-headline">
+          <h2>Experiences I've <span class="about-headline-accent">Built.</span></h2>
+        </div>
+
+        <div class="experience-timeline">
+          <!-- Experience Card 1: Android Intern -->
+          <article class="timeline-card">
+            <div class="timeline-header">
+              <div class="timeline-role-title">
+                <h3>Android Application Development Intern</h3>
+                <span class="timeline-company">iBase Electrosoft LLP</span>
+              </div>
+              <span class="timeline-badge">SEP 2025 – OCT 2025</span>
+            </div>
+
+            <div class="timeline-body-grid">
+              <div class="timeline-text-content">
+                <p class="timeline-summary">
+                  Completed an intensive internship focused on Android application development, mobile UI design, and practical software implementation.
+                </p>
+                <ul class="timeline-bullets">
+                  <li>Successfully completed a one-month internship program focused on Android Application Development.</li>
+                  <li>Participated in interactive technical sessions and practical project activities.</li>
+                  <li>Worked on assigned development tasks and gained exposure to Android application development concepts.</li>
+                  <li>Strengthened technical knowledge, problem-solving abilities, and practical development skills.</li>
+                </ul>
+                <div class="timeline-tech-pills">
+                  <span class="tech-tag">Android</span>
+                  <span class="tech-tag">Java / Kotlin</span>
+                  <span class="tech-tag">Mobile UI</span>
+                  <span class="tech-tag">XML Layouts</span>
+                  <span class="tech-tag">Android Studio</span>
+                  <span class="tech-tag">Problem-Solving</span>
+                </div>
+              </div>
+
+              <!-- Certificate Preview -->
+              <div class="timeline-cert-preview">
+                <a href="android_internship_enhanced.png" target="_blank" class="cert-image-link" title="Click to view full certificate">
+                  <img src="android_internship_enhanced.png" alt="Android Application Development Certificate - iBase Electrosoft LLP" class="timeline-cert-img" loading="lazy">
+                  <div class="cert-zoom-overlay">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v6M8 11h6"/></svg>
+                    <span>View Certificate ↗</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Experience Card 2: Python Intern -->
+          <article class="timeline-card timeline-card-python">
+            <div class="timeline-header">
+              <div class="timeline-role-title">
+                <h3>Python Intern</h3>
+                <span class="timeline-company">iBase Electrosoft LLP</span>
+              </div>
+              <span class="timeline-badge">OCT 2024 – NOV 2024</span>
+            </div>
+
+            <div class="timeline-body-grid">
+              <div class="timeline-text-content">
+                <p class="timeline-summary">
+                  Completed a 60-hour intensive internship program focused on Python programming fundamentals, object-oriented concepts, and project evaluations.
+                </p>
+                <ul class="timeline-bullets">
+                  <li>Successfully completed a 60-hour internship program focused on Python programming.</li>
+                  <li>Participated in practical learning sessions, programming activities, and project evaluations.</li>
+                  <li>Worked on assigned Python-related tasks to strengthen programming fundamentals.</li>
+                  <li>Developed a better understanding of Python concepts through hands-on learning and interactive sessions.</li>
+                </ul>
+                <div class="timeline-tech-pills">
+                  <span class="tech-tag">Python 3</span>
+                  <span class="tech-tag">OOP Fundamentals</span>
+                  <span class="tech-tag">Data Structures</span>
+                  <span class="tech-tag">Algorithms</span>
+                  <span class="tech-tag">File Handling</span>
+                  <span class="tech-tag">Debugging</span>
+                </div>
+              </div>
+
+              <!-- Certificate Preview -->
+              <div class="timeline-cert-preview">
+                <a href="python_internship_enhanced.png" target="_blank" class="cert-image-link" title="Click to view full certificate">
+                  <img src="python_internship_enhanced.png" alt="Python Internship Certificate - iBase Electrosoft LLP" class="timeline-cert-img" loading="lazy">
+                  <div class="cert-zoom-overlay">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/><path d="M11 8v6M8 11h6"/></svg>
+                    <span>View Certificate ↗</span>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: PROJECTS -->
+    <section class="projects-section" id="projects">
+      <div class="container">
+        <!-- Eyebrow label -->
+        <div class="about-eyebrow">03 / PROJECTS</div>
+
+        <!-- Big editorial headline (Consistent with Section 01 & 02) -->
+        <div class="about-headline">
+          <h2>Production systems built with <span class="about-headline-accent">Purpose.</span></h2>
+        </div>
+
+        <!-- Project 1: ENCLAVE -->
+        <article class="project-feature-card">
+          <div class="project-content">
+            <h3 class="project-title">ENCLAVE <span style="display:block; font-size:1.05rem; font-weight:500; color:var(--text-muted); margin-top:4px;">Browser-Based Analytics Platform</span></h3>
+            
+            <p class="project-tagline">
+              A privacy-first browser analytics tool that cleans CSV, TSV, and TXT files and turns them into visual insights without sending data to a server.
+            </p>
+
+            <ul class="project-bullets">
+              <li><strong>Data Cleaning:</strong> 15+ reversible operations with live previews and undo, including deduplication, imputation, and outlier filtering.</li>
+              <li><strong>Insights &amp; Exports:</strong> Interactive charts, table filtering, analytics, and protected CSV/PDF exports generated entirely in-browser.</li>
+            </ul>
+
+            <div class="project-stack-pills">
+              <span class="tech-tag">JavaScript (ES6+)</span>
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">jsPDF</span>
+              <span class="tech-tag">Client-Side Memory</span>
+              <span class="tech-tag">Zero Server Footprint</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://enclave-jet-omega.vercel.app/" target="_blank" rel="noopener" class="btn btn-primary project-top-link">
+                <span>LIVE DEMO ↗</span>
+              </a>
+              <a href="https://github.com/RinaSarbhukan/Enclave-2.0.git" target="_blank" rel="noopener" class="btn btn-primary project-top-link">
+                <span>VIEW REPOSITORY ↗</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Enclave Video Demo -->
+          <div class="project-preview">
+            <div class="project-video-wrap">
+              <video class="project-demo-video" autoplay loop muted playsinline>
+                <source src="Enclave.mp4" type="video/mp4">
+                Your browser does not support embedded videos.
+              </video>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: TaskMate -->
+        <article class="project-feature-card reversed">
+          <div class="project-content">
+            <h3 class="project-title">TaskMate <span style="display:block; font-size:1.05rem; font-weight:500; color:var(--text-muted); margin-top:4px;">Django Task Tracker</span></h3>
+            <p class="project-tagline">
+              A Django task tracker for organizing personal tasks, setting priorities, and keeping track of progress.
+            </p>
+            <ul class="project-bullets">
+              <li><strong>Task Tracking:</strong> Create, edit, delete, and complete tasks with status, priority, and optional due dates.</li>
+              <li><strong>Organization:</strong> Filter tasks by status or priority; Django and SQLite provide persistent local storage.</li>
+            </ul>
+            <div class="project-stack-pills">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Django 5.2</span>
+              <span class="tech-tag">SQLite</span>
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/RinaSarbhukan/Taskmatee.git" target="_blank" rel="noopener" class="btn btn-primary project-top-link">
+                <span>VIEW REPOSITORY ↗</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="project-preview">
+            <div class="project-video-wrap">
+              <video class="project-demo-video" autoplay loop muted playsinline>
+                <source src="taskmate.mp4" type="video/mp4">
+                Your browser does not support embedded videos.
+              </video>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3: SkyCast -->
+        <article class="project-feature-card">
+          <div class="project-content">
+            <h3 class="project-title">SkyCast <span style="display:block; font-size:1.05rem; font-weight:500; color:var(--text-muted); margin-top:4px;">Seasonal Weather Experience</span></h3>
+            <p class="project-tagline">
+              A responsive weather app with city forecasts, detailed conditions, and dynamic seasonal visuals.
+            </p>
+            <ul class="project-bullets">
+              <li><strong>Forecasts:</strong> Search cities, switch temperature units, and view current conditions, hourly updates, and a 7-day outlook.</li>
+              <li><strong>Weather &amp; Themes:</strong> Explore detailed weather metrics with responsive, animated themes that adapt to seasons and conditions.</li>
+            </ul>
+            <div class="project-stack-pills">
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">WeatherAPI.com</span>
+              <span class="tech-tag">Responsive UI</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://rinasarbhukan.github.io/SkyCast/" target="_blank" rel="noopener" class="btn btn-primary project-top-link">
+                <span>LIVE DEMO ↗</span>
+              </a>
+              <a href="https://github.com/RinaSarbhukan/SkyCast.git" target="_blank" rel="noopener" class="btn btn-primary project-top-link">
+                <span>VIEW REPOSITORY ↗</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="project-preview">
+            <div class="project-video-wrap">
+              <video class="project-demo-video" autoplay loop muted playsinline>
+                <source src="skycast.mp4" type="video/mp4">
+                Your browser does not support embedded videos.
+              </video>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4: PingPilot -->
+        <article class="project-feature-card reversed project-pingpilot">
+          <div class="project-badge-row">
+            <span class="badge-status badge-dev">In Development</span>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">PingPilot <span style="display:block; font-size:1.05rem; font-weight:500; color:var(--text-muted); margin-top:4px;">Uptime &amp; API Monitoring Platform</span></h3>
+            <p class="project-tagline">
+              A full-stack platform that checks user-added URLs every 1–15 minutes and tracks status, response times, and downtime.
+            </p>
+            <ul class="project-bullets">
+              <li><strong>Monitoring:</strong> Scheduled health checks, uptime statistics, response-time charts, and automatic cleanup of old check data.</li>
+              <li><strong>Security &amp; Alerts:</strong> JWT authentication, failure alerts, public status pages, SSRF protection, timeouts, and rate limiting.</li>
+            </ul>
+            <div class="project-stack-pills">
+              <span class="tech-tag">React.js</span>
+              <span class="tech-tag">Vite</span>
+              <span class="tech-tag">Tailwind CSS</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">Express.js</span>
+              <span class="tech-tag">MongoDB Atlas</span>
+              <span class="tech-tag">Recharts</span>
+              <span class="tech-tag">JWT</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/RinaSarbhukan" target="_blank" rel="noopener" class="btn btn-primary project-top-link">
+                <span>VIEW REPOSITORY ↗</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="project-preview">
+            <div class="project-preview-box">
+              <div class="mockup-header">
+                <span class="mockup-title">PINGPILOT // TELEMETRY HUB</span>
+                <span class="ping-status-dot">All Systems Operational</span>
+              </div>
+              <div class="ping-server-row">
+                <div class="ping-info-top">
+                  <span>api.production.gateway/v1</span>
+                  <span style="color:#10b981;">99.98% · 28ms</span>
+                </div>
+                <div class="ping-bars">
+                  <span class="ping-bar-slice"></span><span class="ping-bar-slice"></span><span class="ping-bar-slice"></span>
+                  <span class="ping-bar-slice"></span><span class="ping-bar-slice"></span><span class="ping-bar-slice"></span>
+                  <span class="ping-bar-slice"></span><span class="ping-bar-slice"></span><span class="ping-bar-slice"></span>
+                  <span class="ping-bar-slice"></span><span class="ping-bar-slice"></span><span class="ping-bar-slice"></span>
+                  <span class="ping-bar-slice"></span><span class="ping-bar-slice"></span><span class="ping-bar-slice"></span>
+                  <span class="ping-bar-slice"></span><span class="ping-bar-slice"></span><span class="ping-bar-slice"></span>
+                </div>
+              </div>
+              <div class="ping-server-row">
+                <div class="ping-info-top">
+                  <span>auth.service.internal/oauth</span>
+                  <span style="color:#10b981;">99.95% · 42ms</span>
+                </div>
+                <div class="ping-bars">
+                  <span class="ping-bar-slice"></span><span class="ping-bar-slice"></span><span class="ping-bar-slice"></span>
+                  <span class="ping-bar-slice"></span><span class="ping-bar-slice"></span><span class="ping-bar-slice"></span>
+                  <span class="ping-bar-slice"></span><span class="ping-bar-slice"></span><span class="ping-bar-slice warn" title="High Latency Warning"></span>
+                  <span class="ping-bar-slice"></span><span class="ping-bar-slice"></span><span class="ping-bar-slice"></span>
+                  <span class="ping-bar-slice"></span><span class="ping-bar-slice"></span><span class="ping-bar-slice"></span>
+                  <span class="ping-bar-slice"></span><span class="ping-bar-slice"></span><span class="ping-bar-slice"></span>
+                </div>
+              </div>
+              <div class="mock-feature-pills" style="margin-top:12px;">
+                <span class="mock-pill">SSRF Guard</span>
+                <span class="mock-pill">1–15m Cron</span>
+                <span class="mock-pill">TTL Auto-Expire</span>
+                <span class="mock-pill">Smart Alert Filter</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- SECTION 4: SKILLS -->
+    <section class="skills-section" id="skills">
+      <div class="container">
+        <!-- Eyebrow label -->
+        <div class="about-eyebrow">04 / TECHNICAL SKILLS</div>
+
+        <!-- Big editorial headline (Consistent with Sections 01, 02 & 03) -->
+        <div class="about-headline">
+          <h2>Tools &amp; technologies behind my <span class="about-headline-accent">Craft.</span></h2>
+        </div>
+
+        <!-- Horizontally Categorized Skills & Tech Stack -->
+        <div class="skills-horizontal-container">
+          
+          <!-- Category 1: Programming Languages -->
+          <div class="skill-category-row">
+            <div class="skill-row-header">
+              <span class="skill-row-index">01 / LANGUAGES</span>
+              <h4>Programming Languages</h4>
+            </div>
+            <div class="skill-row-badges">
+              <div class="skill-pattern-badge"><i class="devicon-python-plain colored"></i> Python</div>
+              <div class="skill-pattern-badge"><i class="devicon-javascript-plain colored"></i> JavaScript (ES6+)</div>
+              <div class="skill-pattern-badge"><i class="devicon-java-plain colored"></i> Java</div>
+              <div class="skill-pattern-badge"><i class="devicon-c-plain colored"></i> C</div>
+              <div class="skill-pattern-badge"><i class="devicon-mysql-plain colored"></i> SQL / MySQL</div>
+              <div class="skill-pattern-badge"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg> OOP Concepts</div>
+              <div class="skill-pattern-badge"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg> Problem-Solving</div>
+            </div>
+          </div>
+
+          <!-- Category 2: Frontend & UI Development -->
+          <div class="skill-category-row">
+            <div class="skill-row-header">
+              <span class="skill-row-index">02 / FRONTEND</span>
+              <h4>Frontend &amp; Web UI</h4>
+            </div>
+            <div class="skill-row-badges">
+              <div class="skill-pattern-badge"><i class="devicon-react-original colored"></i> React.js</div>
+              <div class="skill-pattern-badge"><i class="devicon-tailwindcss-original colored"></i> Tailwind CSS</div>
+              <div class="skill-pattern-badge"><i class="devicon-vitejs-plain colored"></i> Vite</div>
+              <div class="skill-pattern-badge"><i class="devicon-html5-plain colored"></i> HTML5</div>
+              <div class="skill-pattern-badge"><i class="devicon-css3-plain colored"></i> CSS3</div>
+              <div class="skill-pattern-badge"><i class="devicon-bootstrap-plain colored"></i> Bootstrap</div>
+              <div class="skill-pattern-badge"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg> Recharts</div>
+            </div>
+          </div>
+
+          <!-- Category 3: Backend & Databases -->
+          <div class="skill-category-row">
+            <div class="skill-row-header">
+              <span class="skill-row-index">03 / BACKEND &amp; DATA</span>
+              <h4>Backend &amp; Databases</h4>
+            </div>
+            <div class="skill-row-badges">
+              <div class="skill-pattern-badge"><i class="devicon-nodejs-plain colored"></i> Node.js</div>
+              <div class="skill-pattern-badge"><i class="devicon-express-original"></i> Express.js</div>
+              <div class="skill-pattern-badge"><i class="devicon-django-plain colored"></i> Django</div>
+              <div class="skill-pattern-badge"><i class="devicon-mongodb-plain colored"></i> MongoDB Atlas</div>
+              <div class="skill-pattern-badge"><i class="devicon-mysql-plain colored"></i> MySQL</div>
+            </div>
+          </div>
+
+          <!-- Category 4: Developer Tools & Cloud -->
+          <div class="skill-category-row">
+            <div class="skill-row-header">
+              <span class="skill-row-index">04 / TOOLS &amp; CLOUD</span>
+              <h4>Developer Tools &amp; Cloud</h4>
+            </div>
+            <div class="skill-row-badges">
+              <div class="skill-pattern-badge"><i class="devicon-git-plain colored"></i> Git</div>
+              <div class="skill-pattern-badge"><i class="devicon-github-original"></i> GitHub</div>
+              <div class="skill-pattern-badge"><i class="devicon-vscode-plain colored"></i> VS Code</div>
+              <div class="skill-pattern-badge"><i class="devicon-vercel-original"></i> Vercel</div>
+              <div class="skill-pattern-badge"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg> Render</div>
+              <div class="skill-pattern-badge"><i class="devicon-netlify-plain colored"></i> Netlify</div>
+              <div class="skill-pattern-badge"><i class="devicon-androidstudio-plain colored"></i> Android Studio</div>
+              <div class="skill-pattern-badge"><i class="devicon-jupyter-plain colored"></i> Jupyter Notebook</div>
+            </div>
+          </div>
+
+          <!-- Category 5: Soft Skills -->
+          <div class="skill-category-row">
+            <div class="skill-row-header">
+              <span class="skill-row-index">05 / SOFT SKILLS</span>
+              <h4>Soft Skills</h4>
+            </div>
+            <div class="skill-row-badges">
+              <div class="skill-pattern-badge"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a4 4 0 0 1-4 4H7l-4 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"/></svg> Communication</div>
+              <div class="skill-pattern-badge"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 20v-1a6 6 0 0 1 12 0v1"/><path d="M16 5.5a3 3 0 0 1 0 5.8M18 14a5 5 0 0 1 3 4.6v1"/></svg> Teamwork</div>
+              <div class="skill-pattern-badge"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7h-9a4 4 0 1 0 0 8h2"/><path d="m16 3 4 4-4 4"/><path d="M4 17h9a4 4 0 1 0 0-8h-2"/><path d="m8 21-4-4 4-4"/></svg> Adaptability</div>
+              <div class="skill-pattern-badge"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M7 9h4M7 12h8"/></svg> Presentation</div>
+              <div class="skill-pattern-badge"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="9"/></svg> Professionalism</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: EDUCATION -->
+    <section class="education-section" id="education">
+      <div class="container">
+        <!-- Eyebrow label -->
+        <div class="about-eyebrow">05 / EDUCATION &amp; PATHWAY</div>
+
+        <!-- Big editorial headline (Consistent with Sections 01, 02, 03 & 04) -->
+        <div class="about-headline">
+          <h2>Foundations that shape my <span class="about-headline-accent">Engineering.</span></h2>
+        </div>
+
+        <!-- Connected Timeline Pathway Cards -->
+        <div class="education-connected-path">
+
+          <!-- Milestone 04: MCA (Current Active) -->
+          <div class="education-path-item active">
+            <div class="education-path-marker">
+              <span>04</span>
+            </div>
+            <article class="education-path-card">
+              <div class="education-card-header">
+                <div class="education-title-group">
+                  <h3>Master of Computer Applications (MCA)</h3>
+                  <p class="education-institution">Tulsiramji Gaikwad-Patil College of Engineering and Technology, Nagpur</p>
+                </div>
+                <span class="education-year-badge">2026 — PRESENT</span>
+              </div>
+              <div class="education-grade">
+                <span class="education-grade-lbl"><strong>Persuing</strong></span>
+              </div>
+              <p class="education-desc">
+                Advanced postgraduate specialization focusing on enterprise application development, distributed system design, cloud infrastructure, modern database architectures, and applied computer science.
+              </p>
+            </article>
+          </div>
+
+          <!-- Milestone 03: BCA -->
+          <div class="education-path-item">
+            <div class="education-path-marker">
+              <span>03</span>
+            </div>
+            <article class="education-path-card">
+              <div class="education-card-header">
+                <div class="education-title-group">
+                  <h3>Bachelor of Computer Applications (BCA)</h3>
+                  <p class="education-institution">Vidya Bharti Mahavidyalaya, Amravati</p>
+                </div>
+                <span class="education-year-badge">2023 — 2026</span>
+              </div>
+              <div class="education-grade">
+                <span class="education-grade-val">8.02</span>
+                <span class="education-grade-lbl">CGPA / 10.0</span>
+              </div>
+              <p class="education-desc">
+                Comprehensive undergraduate program encompassing full-stack web development, database management systems (DBMS), data structures and algorithms, object-oriented programming (Java/C++), and modern software engineering paradigms.
+              </p>
+            </article>
+          </div>
+
+          <!-- Milestone 02: 12th Grade -->
+          <div class="education-path-item">
+            <div class="education-path-marker">
+              <span>02</span>
+            </div>
+            <article class="education-path-card">
+              <div class="education-card-header">
+                <div class="education-title-group">
+                  <h3>Higher Secondary Education (12th Grade)</h3>
+                  <p class="education-institution">Satpuda Junior Science College, Jalgaon Jamod</p>
+                </div>
+                <span class="education-year-badge">2020 — 2022</span>
+              </div>
+              <div class="education-grade">
+                <span class="education-grade-val">81.00%</span>
+                <span class="education-grade-lbl">Science Stream</span>
+              </div>
+              <p class="education-desc">
+                Rigorous science curriculum with focus on Physics, Chemistry, and Advanced Mathematics, establishing strong quantitative reasoning and analytical problem-solving skills.
+              </p>
+            </article>
+          </div>
+
+          <!-- Milestone 01: 10th Grade -->
+          <div class="education-path-item">
+            <div class="education-path-marker">
+              <span>01</span>
+            </div>
+            <article class="education-path-card">
+              <div class="education-card-header">
+                <div class="education-title-group">
+                  <h3>Secondary School Certificate (10th Grade)</h3>
+                  <p class="education-institution">Z.P. High School, Pimpalgaon Kale</p>
+                </div>
+                <span class="education-year-badge">2019 — 2020</span>
+              </div>
+              <div class="education-grade">
+                <span class="education-grade-val">89.80%</span>
+                <span class="education-grade-lbl">First Class with Distinction</span>
+              </div>
+              <p class="education-desc">
+                Graduated with First Class with Distinction, demonstrating consistent academic dedication, fundamental scientific aptitude, and discipline.
+              </p>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: CERTIFICATIONS -->
+    <section class="certifications-section" id="certifications">
+      <div class="container">
+        <!-- Eyebrow label -->
+        <div class="about-eyebrow">06 / CERTIFICATIONS</div>
+
+        <!-- Big editorial headline -->
+        <div class="about-headline">
+          <h2>Verified credentials that validate my <span class="about-headline-accent">Expertise.</span></h2>
+        </div>
+
+        <div class="certs-grid">
+          <!-- Cert 1: Claude Code -->
+          <article class="cert-card">
+            <a href="claude-academy-badge-claude-code-101.pdf" target="_blank" rel="noopener" class="cert-preview-link">
+              <img src="claude_certificate_preview.png" alt="Claude Code 101 completion badge awarded to Rina Sarbhukan" class="cert-image-preview" loading="lazy">
+            </a>
+            <h3>Claude Code 101</h3>
+            <span class="cert-issuer">Claude Academy</span>
+            <p>Completed Claude Academy's introductory Claude Code course.</p>
+            <div class="cert-footer-badge">
+              <a href="claude-academy-badge-claude-code-101.pdf" target="_blank" rel="noopener">View Certificate ↗</a>
+            </div>
+          </article>
+
+          <!-- Cert 2: Android Application Development -->
+          <article class="cert-card">
+            <a href="android_internship_enhanced.png" target="_blank" rel="noopener" class="cert-preview-link">
+              <img src="android_internship_enhanced.png" alt="Android Application Development internship certificate from iBase Electrosoft LLP" class="cert-image-preview" loading="lazy">
+            </a>
+            <h3>Android Application Development</h3>
+            <span class="cert-issuer">iBase Electrosoft LLP</span>
+            <p>Completed a one-month internship program in Android application development.</p>
+            <div class="cert-footer-badge">
+              <a href="android_internship_enhanced.png" target="_blank" rel="noopener">View Certificate ↗</a>
+            </div>
+          </article>
+
+          <!-- Cert 3: Python -->
+          <article class="cert-card">
+            <a href="python_internship_enhanced.png" target="_blank" rel="noopener" class="cert-preview-link">
+              <img src="python_internship_enhanced.png" alt="Python programming internship certificate from iBase Electrosoft LLP" class="cert-image-preview" loading="lazy">
+            </a>
+            <h3>Python Programming</h3>
+            <span class="cert-issuer">iBase Electrosoft LLP</span>
+            <p>Completed a 60-hour internship focused on Python programming fundamentals and practical project work.</p>
+            <div class="cert-footer-badge">
+              <a href="python_internship_enhanced.png" target="_blank" rel="noopener">View Certificate ↗</a>
+            </div>
+          </article>
+
+          <!-- Cert 4: Power BI -->
+          <article class="cert-card">
+            <a href="powerbi.pdf" target="_blank" rel="noopener" class="cert-preview-link">
+              <img src="powerbi_certificate_preview.png" alt="Power BI workshop completion certificate awarded to Rina Sarbhukan" class="cert-image-preview" loading="lazy">
+            </a>
+            <h3>Power BI Workshop</h3>
+            <span class="cert-issuer">OfficeMaster</span>
+            <p>Completed a Power BI workshop on creating AI-powered interactive dashboards.</p>
+            <div class="cert-footer-badge">
+              <a href="powerbi.pdf" target="_blank" rel="noopener">View Certificate ↗</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: EXTRACURRICULARS -->
+    <section class="extracurricular-section" id="extracurriculars">
+      <div class="container">
+        <div class="about-eyebrow">07 / EXTRACURRICULARS</div>
+
+        <div class="about-headline">
+          <h2>Creativity and confidence beyond the <span class="about-headline-accent">Classroom.</span></h2>
+        </div>
+
+        <div class="extracurricular-grid">
+          <article class="extracurricular-card">
+            <img src="singing compition.jpeg" alt="Rina receiving recognition at a singing competition" loading="lazy">
+            <h3>Singing</h3>
+            <p>Taking part in singing competitions lets me share my love of music while building confidence and stage presence.</p>
+          </article>
+
+          <article class="extracurricular-card">
+            <img src="mahindra.jpeg" alt="Rina receiving a certificate after soft-skills training" loading="lazy">
+            <h3>Soft Skills</h3>
+            <p>Soft-skills training strengthened my communication, collaboration, and confidence in professional settings.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8: CONTACT -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <!-- Eyebrow label -->
+        <div class="about-eyebrow">08 / CONTACT</div>
+
+        <!-- Big editorial headline -->
+        <div class="about-headline">
+          <h2>Let’s discuss opportunities &amp; <span class="about-headline-accent">Collaborate.</span></h2>
+        </div>
+
+        <div class="contact-grid">
+          
+          <!-- Contact Info Column -->
+          <div class="contact-info-col">
+            <p class="contact-subtext">
+              Whether you have an opening for a full-stack developer role, want to collaborate on software architecture, or simply wish to connect, feel free to reach out directly.
+            </p>
+
+            <div class="contact-channel-list">
+              <!-- Email Item -->
+              <div class="contact-channel-item">
+                <div class="channel-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </div>
+                <div class="channel-details">
+                  <small>Direct Email</small>
+                  <strong>rinasarbhukan31@gmail.com</strong>
+                </div>
+                <button class="copy-btn-mini" id="copy-email-btn" data-email="rinasarbhukan31@gmail.com">
+                  Copy Email
+                </button>
+              </div>
+
+              <!-- Phone Item -->
+              <div class="contact-channel-item">
+                <div class="channel-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <div class="channel-details">
+                  <small>Phone / WhatsApp</small>
+                  <strong>+91-7385956276</strong>
+                </div>
+              </div>
+
+              <!-- GitHub Item -->
+              <div class="contact-channel-item">
+                <div class="channel-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                </div>
+                <div class="channel-details">
+                  <small>Code Repositories</small>
+                  <strong>github.com/RinaSarbhukan</strong>
+                </div>
+                <a href="https://github.com/RinaSarbhukan" target="_blank" rel="noopener" class="copy-btn-mini">
+                  Visit
+                </a>
+              </div>
+
+              <!-- LinkedIn Item -->
+              <div class="contact-channel-item">
+                <div class="channel-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.56c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM3.56 9h3.56v11.45H3.56V9Z"/></svg>
+                </div>
+                <div class="channel-details">
+                  <small>LinkedIn Profile</small>
+                  <strong>linkedin.com/in/rina-sarbhukan-0563183a3</strong>
+                </div>
+                <a href="https://www.linkedin.com/in/rina-sarbhukan-0563183a3/" target="_blank" rel="noopener" class="copy-btn-mini">
+                  Visit
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Contact Form -->
+          <div class="contact-form-box">
+            <h3>Send a Message</h3>
+            <p class="form-note">Fill out this quick form and I will respond within 24 hours.</p>
+
+            <form id="contact-form" action="https://formsubmit.co/rinasarbhukan31@gmail.com" method="POST">
+              <input type="hidden" name="_subject" value="New message from your portfolio">
+              <div class="form-row-2col">
+                <div class="form-group">
+                  <label for="contact-name">Your Name</label>
+                  <input type="text" id="contact-name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-email">Email Address</label>
+                  <input type="email" id="contact-email" name="email" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-topic">Discussion Subject</label>
+                <select id="contact-topic" name="topic">
+                  <option value="Full-Time Engineering Opening">Full-Time Developer Opening</option>
+                  <option value="Project Collaboration">Project Architecture &amp; Collaboration</option>
+                  <option value="Technical Discovery Call">Technical Discovery Call</option>
+                  <option value="General Inquiries">General Discussion</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message / Details</label>
+                <textarea id="contact-message" name="message" rows="3" required></textarea>
+              </div>
+
+              <div class="form-submit-row">
+                <button type="submit" class="btn btn-primary" style="width: 100%;">
+                  <span>SEND MESSAGE</span>
+                  <span class="btn-arrow">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                  </span>
+                </button>
+              </div>
+
+              <div class="form-success-banner" id="form-success-banner">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                <span>Thank you! Your message has been received. I will reply shortly.</span>
+              </div>
+              <div class="form-error-banner" id="form-error-banner" role="alert">
+                Sorry, your message could not be sent. Please try again or email rinasarbhukan31@gmail.com directly.
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      
+      <!-- Black Theme Header (Compact & Short) -->
+      <div class="footer-header-banner">
+        <h3 class="footer-headline-compact">Let’s engineer something together.</h3>
+
+        <div class="footer-header-actions">
+          <a href="mailto:rinasarbhukan31@gmail.com" class="btn btn-white btn-sm">
+            <span>GET IN TOUCH</span>
+            <span class="btn-arrow">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
+          </a>
+          <a href="Rina_Sarbhukan_Resume%20(3).pdf" target="_blank" rel="noopener" class="btn btn-outline-dark btn-sm">
+            <span>RESUME ↗</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Horizontal Navigation Links -->
+      <nav class="footer-nav-horizontal" aria-label="Footer Navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#extracurriculars">Extracurriculars</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom-bar">
+        <p>© 2026 by Rina Sarbhukan. Built with modern web standards.</p>
+        <p>Maharashtra, India · Available for Global Remote Opportunities</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
